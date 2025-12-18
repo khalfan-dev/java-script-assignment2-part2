@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var city = prompt("Enter your city name:");
+
+if (city === "Karachi") {
+    alert("Welcome to city of lights");
+}
+var gender = prompt("Enter your gender:");
+
+if (gender === "male") {
+    alert("Good Morning Sir.");
+} else if (gender === "female") {
+    alert("Good Morning Ma’am.");
+}
+var color = prompt("Enter traffic signal color:");
+
+if (color === "red") {
+    alert("Must Stop");
+} else if (color === "yellow") {
+    alert("Ready to move");
+} else if (color === "green") {
+    alert("Move now");
+}
+var fuel = prompt("Enter remaining fuel in litres:");
+
+if (fuel < 0.25) {
+    alert("Please refill the fuel in your car");
+}
+var a = 4;
+
+if (++a === 5) {
+    alert("given condition for variable a is true");
+}
+var subject1 = +prompt("Enter marks of Subject 1:");
+var subject2 = +prompt("Enter marks of Subject 2:");
+var subject3 = +prompt("Enter marks of Subject 3:");
+var totalMarks = +prompt("Enter total marks:");
+
+var obtainedMarks = subject1 + subject2 + subject3;
+var percentage = (obtainedMarks / totalMarks) * 100;
+
+document.write("Total Marks: " + totalMarks + "<br>");
+document.write("Marks Obtained: " + obtainedMarks + "<br>");
+document.write("Percentage: " + percentage + "%<br>");
+
+if (percentage >= 80) {
+    document.write("Grade: A-one");
+} else if (percentage >= 70) {
+    document.write("Grade: A");
+} else if (percentage >= 60) {
+    document.write("Grade: B");
+} else if (percentage >= 50) {
+    document.write("Grade: C");
+} else if (percentage >= 40) {
+    document.write("Grade: D");
+} else {
+    document.write("Grade: Fail");
+}
+var secretNumber = 7; // number between 1 and 10
+var userGuess = +prompt("Guess the secret number (1 to 10):");
+
+if (userGuess === secretNumber) {
+    alert("Bingo! Correct answer");
+} else if (userGuess + 1 === secretNumber) {
+    alert("Close enough to the correct answer");
+}
+var number = +prompt("Enter a number:");
+
+if (number % 3 === 0) {
+    alert("The number is divisible by 3");
+}
+var number = +prompt("Enter a number:");
+
+if (number % 2 === 0) {
+    alert("The number is Even");
+} else {
+    alert("The number is Odd");
+}
+var temperature = +prompt("Enter the temperature in °C:");
+
+if (temperature > 40) {
+    alert("It is too hot outside.");
+} else if (temperature > 30) {
+    alert("The Weather today is Normal.");
+} else if (temperature > 20) {
+    alert("Today’s Weather is cool.");
+} else if (temperature > 10) {
+    alert("OMG! Today’s weather is so Cool.");
+} else {
+    alert("It’s very cold today!");
+}
+var num1 = +prompt("Enter the first number:");
+var num2 = +prompt("Enter the second number:");
+var operator = prompt("Enter the operation (+, -, *, /, %)");
+
+var result;
+
+if (operator === "+") {
+    result = num1 + num2;
+} else if (operator === "-") {
+    result = num1 - num2;
+} else if (operator === "*") {
+    result = num1 * num2;
+} else if (operator === "/") {
+    result = num1 / num2;
+} else if (operator === "%") {
+    result = num1 % num2;
+} else {
+    alert("Invalid operator!");
+}
+
+if (result !== undefined) {
+    alert("The result of " + num1 + " " + operator + " " + num2 + " = " + result);
+}
+
+    </script>
+</body>
+</html>
